@@ -79,3 +79,10 @@ body {
   transform: scale(1.04);
   background: #245643;
 }
+
+.btn:active {
+  color: #245643;
+  background: #fff;
+  transition: all 0.4s ease;
+  transform: scale(1);
+}
